@@ -1,0 +1,41 @@
+
+{
+  "expo": {
+    "name": "PiP Demo",
+    "slug": "pip-demo-2026",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.pip.detector.demo",
+      "infoPlist": {
+        "UIBackgroundModes": ["audio", "picture-in-picture"]
+      }
+    },
+    "android": {
+      "package": "com.pip.detector.demo",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#000000"
+      },
+      "intentFilters": [
+        {
+          "action": "android.intent.action.VIEW",
+          "data": { "scheme": "pip-demo" }
+        }
+      ]
+    },
+    "plugins": [
+      "expo-av",
+      ["@videosdk.live/react-native-pip-android", { "aspectRatio": [16, 9] }]
+    ]
+  }
+}

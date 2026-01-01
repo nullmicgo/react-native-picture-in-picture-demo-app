@@ -1,0 +1,7 @@
+{
+  "name": "PiP Detector Demo 2026",
+  "description": "A professional demo showing real-time Picture-in-Picture detection for mobile and web, featuring status tracking, analytics logging, and high-fidelity UI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
